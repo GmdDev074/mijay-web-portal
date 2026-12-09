@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="700" viewBox="0 0 1440 700">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B1E1A"/>
+      <stop offset="100%" stop-color="#B8924A" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="700" fill="url(#g)"/>
+  <ellipse cx="748.8000000000001" cy="504" rx="403.20000000000005" ry="28" fill="#000" opacity="0.12"/>
+  <path d="M316.8 434 C403.20000000000005 364, 576 336, 792.0000000000001 350 C1036.8 364, 1180.8 406, 1123.2 462 C1007.9999999999999 489.99999999999994, 576 504, 316.8 434Z" fill="#FAF7F2" opacity="0.92"/>
+  <path d="M792.0000000000001 350 C835.1999999999999 294, 892.8 252, 979.2 238.00000000000003" stroke="#FAF7F2" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <text x="720" y="616" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#2B1E1A" opacity="0.7">Step Into Your Story</text>
+</svg>

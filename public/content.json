@@ -1,0 +1,1225 @@
+{
+  "settings": {
+    "announcement": "Free delivery on orders above Rs. 6,000 | Easy 14-day exchange",
+    "freeDeliveryAmount": 6000,
+    "deliveryFee": 250,
+    "whatsapp": "923000000000",
+    "email": "hello@ourfootwear.pk",
+    "phone": "+92 300 0000000",
+    "social": {
+      "instagram": "https://instagram.com/ourfootwear",
+      "facebook": "https://facebook.com/ourfootwear",
+      "tiktok": "https://tiktok.com/@ourfootwear"
+    },
+    "contentVersion": 3
+  },
+  "products": [
+    {
+      "id": "p001",
+      "name": "Noir Pointe",
+      "slug": "noir-pointe",
+      "description": "Noir Pointe is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "heels",
+      "price": 4200,
+      "oldPrice": 5200,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-1-a.jpg",
+            "/images/products/pool-1-b.jpg"
+          ]
+        },
+        {
+          "name": "Wine",
+          "hex": "#7A1F35",
+          "images": [
+            "/images/products/pool-8-a.jpg",
+            "/images/products/pool-8-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "new",
+        "heels"
+      ],
+      "createdAt": "2025-11-01T00:00:00.000Z"
+    },
+    {
+      "id": "p002",
+      "name": "Rose Arch",
+      "slug": "rose-arch",
+      "description": "Rose Arch is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "heels",
+      "price": 4800,
+      "oldPrice": 5800,
+      "colors": [
+        {
+          "name": "Blush",
+          "hex": "#E8B4B8",
+          "images": [
+            "/images/products/pool-2-a.jpg",
+            "/images/products/pool-2-b.jpg"
+          ]
+        },
+        {
+          "name": "Nude",
+          "hex": "#D2B48C",
+          "images": [
+            "/images/products/pool-9-a.jpg",
+            "/images/products/pool-9-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "soldOut": false,
+      "tags": [
+        "new",
+        "heels"
+      ],
+      "createdAt": "2025-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "p003",
+      "name": "Velvet Rise",
+      "slug": "velvet-rise",
+      "description": "Velvet Rise is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "heels",
+      "price": 5500,
+      "colors": [
+        {
+          "name": "Burgundy",
+          "hex": "#5C1527",
+          "images": [
+            "/images/products/pool-3-a.jpg",
+            "/images/products/pool-3-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "heels"
+      ],
+      "createdAt": "2025-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "p004",
+      "name": "Gold Stride",
+      "slug": "gold-stride",
+      "description": "Gold Stride is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "heels",
+      "price": 3900,
+      "oldPrice": 4500,
+      "colors": [
+        {
+          "name": "Gold",
+          "hex": "#B8924A",
+          "images": [
+            "/images/products/pool-4-a.jpg",
+            "/images/products/pool-4-b.jpg"
+          ]
+        },
+        {
+          "name": "Champagne",
+          "hex": "#F7E7CE",
+          "images": [
+            "/images/products/pool-11-a.jpg",
+            "/images/products/pool-11-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "soldOut": false,
+      "tags": [
+        "heels",
+        "sale"
+      ],
+      "createdAt": "2025-11-04T00:00:00.000Z"
+    },
+    {
+      "id": "p005",
+      "name": "Midnight Curve",
+      "slug": "midnight-curve",
+      "description": "Midnight Curve is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "heels",
+      "price": 5200,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-5-a.jpg",
+            "/images/products/pool-5-b.jpg"
+          ]
+        },
+        {
+          "name": "Navy",
+          "hex": "#1B2A4A",
+          "images": [
+            "/images/products/pool-12-a.jpg",
+            "/images/products/pool-12-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "heels"
+      ],
+      "createdAt": "2025-11-05T00:00:00.000Z"
+    },
+    {
+      "id": "p006",
+      "name": "Silk Ladder",
+      "slug": "silk-ladder",
+      "description": "Silk Ladder is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "heels",
+      "price": 4600,
+      "oldPrice": 5400,
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#FAF7F2",
+          "images": [
+            "/images/products/pool-6-a.jpg",
+            "/images/products/pool-6-b.jpg"
+          ]
+        },
+        {
+          "name": "Sand",
+          "hex": "#EADCC8",
+          "images": [
+            "/images/products/pool-13-a.jpg",
+            "/images/products/pool-13-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "soldOut": false,
+      "tags": [
+        "new",
+        "heels"
+      ],
+      "createdAt": "2025-11-06T00:00:00.000Z"
+    },
+    {
+      "id": "p007",
+      "name": "City Breeze",
+      "slug": "city-breeze",
+      "description": "City Breeze is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "flats",
+      "price": 2200,
+      "oldPrice": 2800,
+      "colors": [
+        {
+          "name": "Tan",
+          "hex": "#C4A484",
+          "images": [
+            "/images/products/pool-7-a.jpg",
+            "/images/products/pool-7-b.jpg"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-14-a.jpg",
+            "/images/products/pool-14-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "soldOut": false,
+      "tags": [
+        "flats",
+        "new"
+      ],
+      "createdAt": "2025-11-07T00:00:00.000Z"
+    },
+    {
+      "id": "p008",
+      "name": "Petal Walk",
+      "slug": "petal-walk",
+      "description": "Petal Walk is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "flats",
+      "price": 1900,
+      "colors": [
+        {
+          "name": "Pink",
+          "hex": "#E8A0BF",
+          "images": [
+            "/images/products/pool-8-a.jpg",
+            "/images/products/pool-8-b.jpg"
+          ]
+        },
+        {
+          "name": "Cream",
+          "hex": "#FFF8E7",
+          "images": [
+            "/images/products/pool-15-a.jpg",
+            "/images/products/pool-15-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "flats"
+      ],
+      "createdAt": "2025-11-08T00:00:00.000Z"
+    },
+    {
+      "id": "p009",
+      "name": "Linen Soft",
+      "slug": "linen-soft",
+      "description": "Linen Soft is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "flats",
+      "price": 2100,
+      "oldPrice": 2500,
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "#D8C3A5",
+          "images": [
+            "/images/products/pool-9-a.jpg",
+            "/images/products/pool-9-b.jpg"
+          ]
+        },
+        {
+          "name": "Olive",
+          "hex": "#6B7F5A",
+          "images": [
+            "/images/products/pool-16-a.jpg",
+            "/images/products/pool-16-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "flats"
+      ],
+      "createdAt": "2025-11-09T00:00:00.000Z"
+    },
+    {
+      "id": "p010",
+      "name": "Dawn Slip",
+      "slug": "dawn-slip",
+      "description": "Dawn Slip is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "flats",
+      "price": 1800,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "images": [
+            "/images/products/pool-10-a.jpg",
+            "/images/products/pool-10-b.jpg"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "#9A9A9A",
+          "images": [
+            "/images/products/pool-17-a.jpg",
+            "/images/products/pool-17-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "soldOut": false,
+      "tags": [
+        "flats",
+        "new"
+      ],
+      "createdAt": "2025-11-10T00:00:00.000Z"
+    },
+    {
+      "id": "p011",
+      "name": "Mocha Glide",
+      "slug": "mocha-glide",
+      "description": "Mocha Glide is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "flats",
+      "price": 2400,
+      "oldPrice": 2900,
+      "colors": [
+        {
+          "name": "Brown",
+          "hex": "#5C4033",
+          "images": [
+            "/images/products/pool-11-a.jpg",
+            "/images/products/pool-11-b.jpg"
+          ]
+        },
+        {
+          "name": "Camel",
+          "hex": "#C19A6B",
+          "images": [
+            "/images/products/pool-18-a.jpg",
+            "/images/products/pool-18-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "flats"
+      ],
+      "createdAt": "2025-11-11T00:00:00.000Z"
+    },
+    {
+      "id": "p012",
+      "name": "Pearl Pump",
+      "slug": "pearl-pump",
+      "description": "Pearl Pump is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "pumps",
+      "price": 3600,
+      "oldPrice": 4200,
+      "colors": [
+        {
+          "name": "Pearl",
+          "hex": "#F0EAD6",
+          "images": [
+            "/images/products/pool-12-a.jpg",
+            "/images/products/pool-12-b.jpg"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-19-a.jpg",
+            "/images/products/pool-19-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "pumps",
+        "new"
+      ],
+      "createdAt": "2025-11-12T00:00:00.000Z"
+    },
+    {
+      "id": "p013",
+      "name": "Ruby Court",
+      "slug": "ruby-court",
+      "description": "Ruby Court is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "pumps",
+      "price": 4100,
+      "colors": [
+        {
+          "name": "Wine",
+          "hex": "#7A1F35",
+          "images": [
+            "/images/products/pool-13-a.jpg",
+            "/images/products/pool-13-b.jpg"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-20-a.jpg",
+            "/images/products/pool-20-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "pumps"
+      ],
+      "createdAt": "2025-11-13T00:00:00.000Z"
+    },
+    {
+      "id": "p014",
+      "name": "Ivory Pointe Pump",
+      "slug": "ivory-pointe",
+      "description": "Ivory Pointe Pump is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "pumps",
+      "price": 3800,
+      "oldPrice": 4400,
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#FAF7F2",
+          "images": [
+            "/images/products/pool-14-a.jpg",
+            "/images/products/pool-14-b.jpg"
+          ]
+        },
+        {
+          "name": "Nude",
+          "hex": "#D2B48C",
+          "images": [
+            "/images/products/pool-21-a.jpg",
+            "/images/products/pool-21-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "soldOut": false,
+      "tags": [
+        "pumps"
+      ],
+      "createdAt": "2025-11-14T00:00:00.000Z"
+    },
+    {
+      "id": "p015",
+      "name": "Sable Line",
+      "slug": "sable-line",
+      "description": "Sable Line is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "pumps",
+      "price": 3500,
+      "oldPrice": 4000,
+      "colors": [
+        {
+          "name": "Sable",
+          "hex": "#58463B",
+          "images": [
+            "/images/products/pool-15-a.jpg",
+            "/images/products/pool-15-b.jpg"
+          ]
+        },
+        {
+          "name": "Taupe",
+          "hex": "#8B7D6B",
+          "images": [
+            "/images/products/pool-22-a.jpg",
+            "/images/products/pool-22-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "soldOut": false,
+      "tags": [
+        "pumps",
+        "sale"
+      ],
+      "createdAt": "2025-11-15T00:00:00.000Z"
+    },
+    {
+      "id": "p016",
+      "name": "Terra Wedge",
+      "slug": "terra-wedge",
+      "description": "Terra Wedge is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "wedges",
+      "price": 3200,
+      "oldPrice": 3800,
+      "colors": [
+        {
+          "name": "Terracotta",
+          "hex": "#C45C3E",
+          "images": [
+            "/images/products/pool-16-a.jpg",
+            "/images/products/pool-16-b.jpg"
+          ]
+        },
+        {
+          "name": "Tan",
+          "hex": "#C4A484",
+          "images": [
+            "/images/products/pool-23-a.jpg",
+            "/images/products/pool-23-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "wedges",
+        "new"
+      ],
+      "createdAt": "2025-11-16T00:00:00.000Z"
+    },
+    {
+      "id": "p017",
+      "name": "Coastal Lift",
+      "slug": "coastal-lift",
+      "description": "Coastal Lift is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "wedges",
+      "price": 2900,
+      "colors": [
+        {
+          "name": "Navy",
+          "hex": "#1B2A4A",
+          "images": [
+            "/images/products/pool-17-a.jpg",
+            "/images/products/pool-17-b.jpg"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "images": [
+            "/images/products/pool-24-a.jpg",
+            "/images/products/pool-24-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "soldOut": false,
+      "tags": [
+        "wedges"
+      ],
+      "createdAt": "2025-11-17T00:00:00.000Z"
+    },
+    {
+      "id": "p018",
+      "name": "Garden Height",
+      "slug": "garden-height",
+      "description": "Garden Height is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "wedges",
+      "price": 3400,
+      "oldPrice": 3900,
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#2F6B4F",
+          "images": [
+            "/images/products/pool-18-a.jpg",
+            "/images/products/pool-18-b.jpg"
+          ]
+        },
+        {
+          "name": "Cream",
+          "hex": "#FFF8E7",
+          "images": [
+            "/images/products/pool-1-a.jpg",
+            "/images/products/pool-1-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "wedges"
+      ],
+      "createdAt": "2025-11-18T00:00:00.000Z"
+    },
+    {
+      "id": "p019",
+      "name": "Sunset Platform",
+      "slug": "sunset-platform",
+      "description": "Sunset Platform is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "wedges",
+      "price": 3700,
+      "oldPrice": 4500,
+      "colors": [
+        {
+          "name": "Coral",
+          "hex": "#E07A5F",
+          "images": [
+            "/images/products/pool-19-a.jpg",
+            "/images/products/pool-19-b.jpg"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "#B8924A",
+          "images": [
+            "/images/products/pool-2-a.jpg",
+            "/images/products/pool-2-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "soldOut": false,
+      "tags": [
+        "wedges",
+        "sale"
+      ],
+      "createdAt": "2025-11-19T00:00:00.000Z"
+    },
+    {
+      "id": "p020",
+      "name": "Last Ember",
+      "slug": "last-ember",
+      "description": "Last Ember is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "last-pairs",
+      "price": 2800,
+      "oldPrice": 4500,
+      "colors": [
+        {
+          "name": "Red",
+          "hex": "#9B2335",
+          "images": [
+            "/images/products/pool-20-a.jpg",
+            "/images/products/pool-20-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        38,
+        39
+      ],
+      "soldOut": false,
+      "tags": [
+        "last-pairs",
+        "sale"
+      ],
+      "createdAt": "2025-11-20T00:00:00.000Z"
+    },
+    {
+      "id": "p021",
+      "name": "Last Onyx",
+      "slug": "last-onyx",
+      "description": "Last Onyx is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "last-pairs",
+      "price": 3100,
+      "oldPrice": 4800,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-21-a.jpg",
+            "/images/products/pool-21-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "last-pairs",
+        "sale"
+      ],
+      "createdAt": "2025-11-21T00:00:00.000Z"
+    },
+    {
+      "id": "p022",
+      "name": "Last Sand",
+      "slug": "last-sand",
+      "description": "Last Sand is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "last-pairs",
+      "price": 2600,
+      "oldPrice": 3900,
+      "colors": [
+        {
+          "name": "Sand",
+          "hex": "#EADCC8",
+          "images": [
+            "/images/products/pool-22-a.jpg",
+            "/images/products/pool-22-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        38
+      ],
+      "soldOut": true,
+      "tags": [
+        "last-pairs"
+      ],
+      "createdAt": "2025-11-22T00:00:00.000Z"
+    },
+    {
+      "id": "p023",
+      "name": "Duo Grace",
+      "slug": "duo-grace",
+      "description": "Duo Grace is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "shoe-bag-combo",
+      "price": 5800,
+      "colors": [
+        {
+          "name": "Wine",
+          "hex": "#7A1F35",
+          "images": [
+            "/images/products/pool-23-a.jpg",
+            "/images/products/pool-23-b.jpg"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a",
+          "images": [
+            "/images/products/pool-6-a.jpg",
+            "/images/products/pool-6-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "shoe-bag-combo",
+        "new"
+      ],
+      "createdAt": "2025-11-23T00:00:00.000Z"
+    },
+    {
+      "id": "p024",
+      "name": "Duo Luxe",
+      "slug": "duo-luxe",
+      "description": "Duo Luxe is crafted for everyday elegance. Soft lining, secure fit, and a silhouette made for Pakistani wardrobes — from brunch to mehndi nights.",
+      "category": "shoe-bag-combo",
+      "price": 6000,
+      "oldPrice": 7200,
+      "colors": [
+        {
+          "name": "Gold",
+          "hex": "#B8924A",
+          "images": [
+            "/images/products/pool-24-a.jpg",
+            "/images/products/pool-24-b.jpg"
+          ]
+        },
+        {
+          "name": "Ivory",
+          "hex": "#FAF7F2",
+          "images": [
+            "/images/products/pool-7-a.jpg",
+            "/images/products/pool-7-b.jpg"
+          ]
+        }
+      ],
+      "sizes": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "soldOut": false,
+      "tags": [
+        "shoe-bag-combo",
+        "sale"
+      ],
+      "createdAt": "2025-11-24T00:00:00.000Z"
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": "h1",
+      "headline": "Step Into Your Story",
+      "subtext": "New season silhouettes for every occasion",
+      "buttonText": "Shop New Arrivals",
+      "buttonLink": "/collection/new-arrivals",
+      "imageDesktop": "/images/heroes/hero-1-desktop.jpg",
+      "imageMobile": "/images/heroes/hero-1-mobile.jpg",
+      "order": 1
+    },
+    {
+      "id": "h2",
+      "headline": "Made to Be Noticed",
+      "subtext": "Heels and pumps that hold their presence",
+      "buttonText": "Shop Heels",
+      "buttonLink": "/collection/heels",
+      "imageDesktop": "/images/heroes/hero-2-desktop.jpg",
+      "imageMobile": "/images/heroes/hero-2-mobile.jpg",
+      "order": 2
+    },
+    {
+      "id": "h3",
+      "headline": "Walk Soft, Stand Tall",
+      "subtext": "Flats and wedges for all-day comfort",
+      "buttonText": "Shop Flats",
+      "buttonLink": "/collection/flats",
+      "imageDesktop": "/images/heroes/hero-3-desktop.jpg",
+      "imageMobile": "/images/heroes/hero-3-mobile.jpg",
+      "order": 3
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "title": "New",
+      "cover": "/images/stories/new.jpg",
+      "media": "/images/stories/new.jpg",
+      "mediaType": "image",
+      "order": 1
+    },
+    {
+      "id": "s2",
+      "title": "Heels",
+      "cover": "/images/stories/heels.jpg",
+      "media": "/images/stories/heels.jpg",
+      "mediaType": "image",
+      "order": 2
+    },
+    {
+      "id": "s3",
+      "title": "Flats",
+      "cover": "/images/stories/flats.jpg",
+      "media": "/images/stories/flats.jpg",
+      "mediaType": "image",
+      "order": 3
+    },
+    {
+      "id": "s4",
+      "title": "Wedges",
+      "cover": "/images/stories/wedges.jpg",
+      "media": "/images/stories/wedges.jpg",
+      "mediaType": "image",
+      "order": 4
+    },
+    {
+      "id": "s5",
+      "title": "Combo",
+      "cover": "/images/stories/combo.jpg",
+      "media": "/images/stories/combo.jpg",
+      "mediaType": "image",
+      "order": 5
+    },
+    {
+      "id": "s6",
+      "title": "Sale",
+      "cover": "/images/stories/sale.jpg",
+      "media": "/images/stories/sale.jpg",
+      "mediaType": "image",
+      "order": 6
+    }
+  ],
+  "reels": [
+    {
+      "id": "r1",
+      "title": "Office edit",
+      "video": "/images/reels/reel-1.jpg",
+      "poster": "/images/reels/reel-1-poster.jpg",
+      "order": 1
+    },
+    {
+      "id": "r2",
+      "title": "Mehndi night",
+      "video": "/images/reels/reel-2.jpg",
+      "poster": "/images/reels/reel-2-poster.jpg",
+      "order": 2
+    },
+    {
+      "id": "r3",
+      "title": "Brunch flats",
+      "video": "/images/reels/reel-3.jpg",
+      "poster": "/images/reels/reel-3-poster.jpg",
+      "order": 3
+    },
+    {
+      "id": "r4",
+      "title": "Evening heels",
+      "video": "/images/reels/reel-4.jpg",
+      "poster": "/images/reels/reel-4-poster.jpg",
+      "order": 4
+    }
+  ],
+  "collectionTiles": [
+    {
+      "id": "c1",
+      "title": "All Footwear",
+      "link": "/collection/all",
+      "image": "/images/collections/all.jpg",
+      "order": 1
+    },
+    {
+      "id": "c2",
+      "title": "Last Pairs",
+      "link": "/collection/last-pairs",
+      "image": "/images/collections/last.jpg",
+      "order": 2
+    },
+    {
+      "id": "c3",
+      "title": "Wedges",
+      "link": "/collection/wedges",
+      "image": "/images/collections/wedges.jpg",
+      "order": 3
+    },
+    {
+      "id": "c4",
+      "title": "Heels",
+      "link": "/collection/heels",
+      "image": "/images/collections/heels.jpg",
+      "order": 4
+    },
+    {
+      "id": "c5",
+      "title": "Pumps",
+      "link": "/collection/pumps",
+      "image": "/images/collections/pumps.jpg",
+      "order": 5
+    },
+    {
+      "id": "c6",
+      "title": "Flats",
+      "link": "/collection/flats",
+      "image": "/images/collections/flats.jpg",
+      "order": 6
+    },
+    {
+      "id": "c7",
+      "title": "Shoe & Bag Combo",
+      "link": "/collection/shoe-bag-combo",
+      "image": "/images/collections/combo.jpg",
+      "order": 7
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rv1",
+      "name": "Ayesha K.",
+      "city": "Lahore",
+      "rating": 5,
+      "text": "Soft insole and elegant shape. Arrived well packed.",
+      "sample": true
+    },
+    {
+      "id": "rv2",
+      "name": "Fatima R.",
+      "city": "Karachi",
+      "rating": 5,
+      "text": "Ordered heels for a wedding — perfect height, no pinch.",
+      "sample": true
+    },
+    {
+      "id": "rv3",
+      "name": "Sara M.",
+      "city": "Islamabad",
+      "rating": 4,
+      "text": "Loved the flats for daily wear. Exchange was simple.",
+      "sample": true
+    },
+    {
+      "id": "rv4",
+      "name": "Hira N.",
+      "city": "Faisalabad",
+      "rating": 5,
+      "text": "Shoe & bag combo looked premium. Will order again.",
+      "sample": true
+    },
+    {
+      "id": "rv5",
+      "name": "Maham S.",
+      "city": "Multan",
+      "rating": 4,
+      "text": "Colour matched the photos. Delivery was quick.",
+      "sample": true
+    }
+  ],
+  "homeSections": {
+    "stories": true,
+    "hero": true,
+    "collections": true,
+    "newArrivals": true,
+    "heels": true,
+    "wedges": true,
+    "flats": true,
+    "reels": true,
+    "reviews": true,
+    "benefits": true
+  },
+  "pages": {
+    "about": {
+      "title": "Our story",
+      "story": "OurFootwear began as a virtual boutique for women who want beautiful shoes without the mall rush. We design and curate flats, heels, pumps, wedges and matching sets — then deliver them across Pakistan. Every pair is chosen for comfort, finish and real-life wear.",
+      "values": [
+        "Comfort without compromise",
+        "Honest pricing",
+        "Pakistan-wide doorstep delivery",
+        "Easy 14-day exchange",
+        "First check, then pay"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Do you have a physical store?",
+        "a": "No. We are a virtual store. Shop online and we deliver across Pakistan."
+      },
+      {
+        "q": "How does Cash on Delivery work?",
+        "a": "Place your order, confirm on WhatsApp, and pay when your parcel arrives. You may check before you pay."
+      },
+      {
+        "q": "What is the exchange policy?",
+        "a": "Easy 14-day exchange on unused pairs with original packaging. See Return & Exchange for details."
+      },
+      {
+        "q": "How do I find my size?",
+        "a": "Use our Size Guide with EU/UK/US and foot length in cm. Measure at home in minutes."
+      },
+      {
+        "q": "Is delivery free?",
+        "a": "Yes — free delivery on orders above Rs. 6,000. A small fee applies below that amount."
+      }
+    ],
+    "returnExchange": "You may request an exchange within 14 days of delivery if the pair is unused, unworn outdoors, and returned in original packaging with all tags. Size exchanges are prioritised subject to stock. To start an exchange, message us on WhatsApp with your order details and clear photos. Refunds are offered only for damaged or incorrect items after verification. Shipping for exchanges may apply outside free-delivery thresholds.",
+    "privacy": "We collect only the details needed to fulfil orders: name, phone, optional email, and delivery address. Information shared via WhatsApp is used to confirm and ship your order. We do not sell personal data. Payment is Cash on Delivery — we do not store card details. Contact hello@ourfootwear.pk for privacy requests.",
+    "terms": "By placing an order with OurFootwear you agree that products are sold as described on the site, prices are in PKR, and orders are confirmed through WhatsApp. Stock is limited; we may cancel and notify you if an item sells out. Delivery times vary by city. Virtual store policies apply — no walk-in pickup. Pakistani law governs these terms."
+  },
+  "sizeGuide": {
+    "rows": [
+      {
+        "eu": 35,
+        "uk": 2.5,
+        "us": 5,
+        "cm": 22
+      },
+      {
+        "eu": 36,
+        "uk": 3.5,
+        "us": 6,
+        "cm": 22.5
+      },
+      {
+        "eu": 37,
+        "uk": 4,
+        "us": 6.5,
+        "cm": 23.5
+      },
+      {
+        "eu": 38,
+        "uk": 5,
+        "us": 7.5,
+        "cm": 24
+      },
+      {
+        "eu": 39,
+        "uk": 6,
+        "us": 8.5,
+        "cm": 25
+      },
+      {
+        "eu": 40,
+        "uk": 6.5,
+        "us": 9,
+        "cm": 25.5
+      },
+      {
+        "eu": 41,
+        "uk": 7.5,
+        "us": 10,
+        "cm": 26.5
+      },
+      {
+        "eu": 42,
+        "uk": 8,
+        "us": 10.5,
+        "cm": 27
+      }
+    ],
+    "howToMeasure": "Stand on paper barefoot. Trace your foot, then measure from heel to longest toe in centimetres. Match the length to the chart. If between sizes, choose the larger EU size for closed styles."
+  }
+}

@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #2B1E1A;
+  --color-ivory: #FAF7F2;
+  --color-sand: #EADCC8;
+  --color-wine: #7A1F35;
+  --color-wine-dark: #5C1527;
+  --color-gold: #B8924A;
+  --color-sage: #2F6B4F;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-espresso font-sans antialiased;
+  margin: 0;
+  min-height: 100dvh;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(234, 220, 200, 0.55), transparent 55%),
+    linear-gradient(180deg, #faf7f2 0%, #f7f2ea 100%);
+  background-attachment: fixed;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-wine);
+  outline-offset: 2px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.section-pad {
+  @apply px-4 py-12 sm:px-6 lg:px-8 lg:py-16;
+}
+
+.section-title {
+  @apply font-display text-[1.75rem] leading-tight tracking-tight text-espresso md:text-4xl;
+}
+
+.section-sub {
+  @apply mt-2 max-w-md text-sm leading-relaxed text-espresso/65 md:text-base;
+}
+
+.btn-primary {
+  @apply inline-flex h-12 items-center justify-center bg-wine px-7 text-[13px] font-semibold tracking-[0.08em] uppercase text-ivory transition duration-300 hover:bg-wine-dark;
+}
+
+.btn-secondary {
+  @apply inline-flex h-12 items-center justify-center border border-espresso/20 bg-transparent px-7 text-[13px] font-semibold tracking-[0.08em] uppercase text-espresso transition duration-300 hover:border-espresso hover:bg-espresso hover:text-ivory;
+}
+
+.img-zoom {
+  @apply h-full w-full object-cover transition duration-700 ease-out;
+}
+
+.group:hover .img-zoom {
+  transform: scale(1.06);
+}
+
+.hairline {
+  @apply border-sand/80;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+/* Admin UI */
+.admin-input {
+  @apply mt-1.5 h-12 w-full border border-sand/90 bg-ivory px-3.5 text-sm text-espresso outline-none transition placeholder:text-espresso/35 focus:border-wine;
+}
+
+.admin-label {
+  @apply block text-[11px] font-semibold tracking-[0.12em] text-espresso/70 uppercase;
+}
+
+.admin-card {
+  @apply border border-sand/80 bg-ivory/95 p-4 shadow-[0_1px_0_rgba(43,30,26,0.03)];
+}
+
+.admin-btn-primary {
+  @apply inline-flex h-11 items-center justify-center bg-wine px-4 text-[11px] font-semibold tracking-[0.12em] text-ivory uppercase transition hover:bg-wine-dark;
+}
+
+.admin-btn-dark {
+  @apply inline-flex h-11 items-center justify-center bg-espresso px-4 text-[11px] font-semibold tracking-[0.12em] text-ivory uppercase transition hover:bg-espresso/90;
+}
+
+.admin-btn-ghost {
+  @apply inline-flex h-11 items-center justify-center border border-sand px-4 text-[11px] font-semibold tracking-[0.12em] text-espresso uppercase transition hover:border-espresso;
+}
+
+.admin-btn-danger {
+  @apply inline-flex h-11 items-center justify-center px-4 text-[11px] font-semibold tracking-[0.12em] text-wine uppercase transition hover:bg-wine/5;
+}

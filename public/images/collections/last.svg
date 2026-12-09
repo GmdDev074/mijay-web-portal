@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EADCC8"/>
+      <stop offset="100%" stop-color="#2F6B4F" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <ellipse cx="416" cy="576" rx="224.00000000000003" ry="32" fill="#000" opacity="0.12"/>
+  <path d="M176 496 C224.00000000000003 416, 320 384, 440.00000000000006 400 C576 416, 656 463.99999999999994, 624 528 C560 560, 320 576, 176 496Z" fill="#FAF7F2" opacity="0.92"/>
+  <path d="M440.00000000000006 400 C463.99999999999994 336, 496 288, 544 272" stroke="#FAF7F2" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <text x="400" y="704" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#2B1E1A" opacity="0.7">Last Pairs</text>
+</svg>
